@@ -1,0 +1,14 @@
+{
+  "name": "rastack",
+  "description": "rastack: social-listening exports to an analysed, narrated deck",
+  "owner": {
+    "name": "Revanka Mulya"
+  },
+  "plugins": [
+    {
+      "name": "rastack",
+      "source": "./skill",
+      "description": "Social-listening exports to an editable deck: sentiment, topics, networks, word cloud and a theory-grounded narrative"
+    }
+  ]
+}

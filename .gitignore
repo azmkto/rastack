@@ -1,0 +1,4 @@
+dev/
+# Theory notes are the user's own: the first run asks for them and keeps them in ~/.rastack/theory.
+skill/skills/rastack/theory/*/
+skill/skills/rastack/theory/_graph.json

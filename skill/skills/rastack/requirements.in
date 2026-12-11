@@ -1,0 +1,22 @@
+# Top-level dependencies. requirements.txt is the pinned lock built from this file:
+#   uv pip compile requirements.in -o requirements.txt --python-version 3.11 --universal
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+scienceplots
+openpyxl
+python-calamine
+pyarrow
+python-pptx
+bertopic
+model2vec
+umap-learn
+hdbscan
+datamapplot
+networkx
+wordcloud
+ftfy
+pywin32; sys_platform == "win32"
+markitdown[pdf,docx,pptx,xlsx]     # pdf-to-note: papers into theory notes

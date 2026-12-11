@@ -1,0 +1,15 @@
+{
+  "name": "rastack",
+  "version": "1.0.0",
+  "description": "Turns raw social-listening exports (.xlsx) into an editable deck (.pptx + PDF): account-based sentiment, topics, networks, word clouds and a theory-grounded narrative written by three agents.",
+  "author": {
+    "name": "Revanka Mulya"
+  },
+  "license": "MIT",
+  "agents": [
+    "./skills/rastack/agents/rastack-modeller.md",
+    "./skills/rastack/agents/rastack-social-analyst.md",
+    "./skills/rastack/agents/rastack-political-adjustment.md"
+  ],
+  "keywords": ["social-listening", "sentiment", "topic-model", "network-analysis", "pptx"]
+}
